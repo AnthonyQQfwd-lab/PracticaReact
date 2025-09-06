@@ -1,0 +1,35 @@
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+
+#segundaPagina {
+    display: flex;           /* coloca los hijos uno al lado del otro */
+    width: 100vw;            /* ocupa todo el ancho de la ventana */
+    height: 100vh;           /* ocupa todo el alto de la ventana */
+    background-color: aqua;  /* fondo de la página */
+}
+
+#rightSide
+{
+    height: 100%;
+}
+
+
+#leftSide {
+    flex: 1;           /* ocupa la mitad izquierda */
+    background-color: black;
+    display: grid;
+
+    place-items: center;
+}
+
+#rightSide {
+    flex: 1;           /* ocupa la mitad derecha */
+    background-color: gray; /* opcional */
+}
